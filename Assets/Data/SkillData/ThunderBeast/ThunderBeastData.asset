@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0462dfb7e058f204989f672df8a7d30d, type: 3}
+  m_Name: ThunderBeastData
+  m_EditorClassIdentifier: Assembly-CSharp::Skill.ThunderBeastData
+  _name: ThunderBeastData
+  _description: ThunderBeastData
+  _sprite: {fileID: -7938766451970158311, guid: 1a0f898db0a263e4eb2efb64c49ca39e, type: 3}
+  _baseCooldawn: 0
+  _distance: 5
+  _damage: 0
+  _defaultCast: {fileID: 1283248047121689579, guid: e3416da87db2f174c982be19edf43986, type: 3}
+  _triggerCast: {fileID: 5152320005843443158, guid: d6fdc65151afb5649887b28e089ca9ef, type: 3}

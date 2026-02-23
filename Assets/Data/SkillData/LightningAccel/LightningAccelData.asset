@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96d9c2a9abc75e34ea2299224f5ec18d, type: 3}
+  m_Name: LightningAccelData
+  m_EditorClassIdentifier: Assembly-CSharp::Skill.LightningAccelData
+  _name: LightningAccel
+  _description: LightningAccel
+  _sprite: {fileID: 5228533124577876628, guid: 862eafd38cb5319438a1e32b772e636b, type: 3}
+  _baseCooldawn: 0
+  _distance: 6
+  _speed: 15

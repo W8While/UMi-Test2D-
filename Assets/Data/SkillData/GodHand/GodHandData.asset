@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35364f33930fbd94d989675d468dc23f, type: 3}
+  m_Name: GodHandData
+  m_EditorClassIdentifier: Assembly-CSharp::Skill.GodHandData
+  _name: GOD HAND
+  _description: GOD HAND
+  _sprite: {fileID: -5265225175345632897, guid: d6e036941bbd9f444ba9bbd46f6acc06, type: 3}
+  _baseCooldawn: 0
+  _shieldDuraction: 5
+  _shield: {fileID: 19641126966644075, guid: 191bb5b3846bb3843b70efe0951b9856, type: 3}
+  _shieldPosition: 1

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7c24e453f003e84d9662aa41ced3c5d, type: 3}
+  m_Name: FireTornadoData
+  m_EditorClassIdentifier: Assembly-CSharp::Skill.FireTornadoData
+  _name: "\u0422\u041E\u0420\u041D\u0410\u0414\u041E"
+  _description: "\u0422\u041E\u0420\u041D\u0410\u0414\u041E"
+  _sprite: {fileID: 4189373730721625591, guid: 11ecee0fd373097418e69a39e45a3bcf, type: 3}
+  _baseCooldawn: 0
+  _damage: 500
+  _preparationTime: 3
+  _fireTornadoObject: {fileID: 2994064975078832229, guid: 9132885737bd97d44b9ded8a035d14ed, type: 3}
+  _damageRadius: 20
+  _distance: 5
+  _ballSpeed: 5

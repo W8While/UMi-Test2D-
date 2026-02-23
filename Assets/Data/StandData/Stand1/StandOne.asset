@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06d28e98ec1fc8043948c7161ce05a70, type: 3}
+  m_Name: StandOne
+  m_EditorClassIdentifier: Assembly-CSharp::Skill.SkillController
+  _baseSkills:
+  - {fileID: 11400000, guid: ef1e5afce83c8734b82b3b89ea4a6233, type: 2}
+  - {fileID: 11400000, guid: 6a7dabc752748bc4c9c278498939f455, type: 2}
+  - {fileID: 11400000, guid: fdedf7a774bb17f4091f2f4d157e66c8, type: 2}
+  - {fileID: 11400000, guid: 19d3bcf5b52ca0243a879f4fc46d5b46, type: 2}
+  - {fileID: 11400000, guid: 3d557b1da6c400946a4863a21b05976c, type: 2}

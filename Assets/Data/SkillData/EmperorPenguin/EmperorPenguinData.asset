@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ca2827f05ea62b4397b63e48f95c81d, type: 3}
+  m_Name: EmperorPenguinData
+  m_EditorClassIdentifier: Assembly-CSharp::Skill.EmperorPenguinData
+  _name: EmperorPenguin
+  _description: EmperorPenguin
+  _sprite: {fileID: 2306947890437694201, guid: d1e1068fb7882e94aa91cb00147bfd52, type: 3}
+  _baseCooldawn: 0
+  _emperorPenguinObject: {fileID: 2064334253080739376, guid: a844cfb093dd2eb498aab49ff12d0876, type: 3}
+  _speed: 5
+  _distance: 3
+  _damage: 0
+  _radius: 0
